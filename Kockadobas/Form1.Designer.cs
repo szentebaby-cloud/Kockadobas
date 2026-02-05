@@ -33,12 +33,15 @@
             // 
             // btnDob
             // 
-            btnDob.Location = new Point(321, 166);
+            btnDob.BackColor = SystemColors.ButtonShadow;
+            btnDob.FlatAppearance.BorderColor = Color.Black;
+            btnDob.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 238);
+            btnDob.Location = new Point(313, 305);
             btnDob.Name = "btnDob";
             btnDob.Size = new Size(174, 56);
             btnDob.TabIndex = 0;
             btnDob.Text = "Dobás";
-            btnDob.UseVisualStyleBackColor = true;
+            btnDob.UseVisualStyleBackColor = false;
             btnDob.Click += btnDob_Click;
             // 
             // Form1
