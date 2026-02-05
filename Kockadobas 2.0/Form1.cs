@@ -14,8 +14,6 @@ namespace Kockadobas_2._0
             pbJ1.Minimum = 0; pbJ1.Maximum = 21; pbJ1.Value = 0;
             pbJ2.Minimum = 0; pbJ2.Maximum = 21; pbJ2.Value = 0;
 
-            btnJ1.Click += btnJ1_Click;
-            btnJ2.Click += btnJ2_Click;
         }
 
         private void Form1_Load(object sender, EventArgs e)
